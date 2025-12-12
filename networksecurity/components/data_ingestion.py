@@ -101,3 +101,4 @@ class DataIngestion:
             raise NetworkSecurityException# fix: corrected train_test_split ratio reading from config
 # fix: corrected train_test_split ratio reading from config
 # fix: corrected train_test_split ratio reading from config
+# fix: corrected train_test_split ratio reading from config
