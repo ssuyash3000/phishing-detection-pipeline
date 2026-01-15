@@ -196,3 +196,4 @@ class ModelTrainer:
 # feat: DagsHub model registry
 # fix: best model selection when all scores are equal
 # feat: model factory with 5 classifiers
+# feat: GridSearchCV hyperparameter tuning
