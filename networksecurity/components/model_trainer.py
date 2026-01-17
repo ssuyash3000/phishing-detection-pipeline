@@ -197,3 +197,4 @@ class ModelTrainer:
 # fix: best model selection when all scores are equal
 # feat: model factory with 5 classifiers
 # feat: GridSearchCV hyperparameter tuning
+# feat: MLflow experiment tracking integrated
