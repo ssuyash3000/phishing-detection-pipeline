@@ -198,3 +198,4 @@ class ModelTrainer:
 # feat: model factory with 5 classifiers
 # feat: GridSearchCV hyperparameter tuning
 # feat: MLflow experiment tracking integrated
+# feat: DagsHub model registry
