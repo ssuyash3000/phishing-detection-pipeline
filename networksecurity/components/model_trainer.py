@@ -199,3 +199,4 @@ class ModelTrainer:
 # feat: GridSearchCV hyperparameter tuning
 # feat: MLflow experiment tracking integrated
 # feat: DagsHub model registry
+# fix: best model selection when all scores are equal
